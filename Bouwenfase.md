@@ -15,7 +15,7 @@ Om de laadsnelheid van de website te verbeteren, heb ik ook de picture methode t
 Als laatste heb ik ook de loading lazy methode geïmplementeerd. Dit betekent dat afbeeldingen pas geladen worden wanneer ze in het zicht van de gebruiker komen, waardoor de laadtijd van de website wordt verbeterd. Al deze technieken hebben bijgedragen aan het verbeteren van de prestaties van de website, en ik ben trots op mijn bijdrage aan dit project.
 
 
-```
+```ejs
 <picture class="home-page_img-plant">
       <source media="(min-width:650px)" srcset="/assets/Home-plant-img.png" width="865" height="665"  loading="lazy">
       <source media="(min-width:465px)" srcset="/assets/Home-plant-img.png" width="465" height="265"  loading="lazy">
